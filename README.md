@@ -6,7 +6,7 @@
 [![Power BI](https://img.shields.io/badge/Power%20BI-Interactive%20Dashboards-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Dataset](https://img.shields.io/badge/UCI%20ML%20Repository-%23697-141B4D)](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success)
 
-An end-to-end statistical, visual, and machine learning evaluation of **Gaussian Copula synthetic tabular data** against **4,424 real higher-education student records** ([UCI Dataset #697](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success)) across three analytical cohorts: **Real** (`4,424`), **Synthetic** (`4,424`), and **Combined** (`8,848`), paired with a synchronized 4-page **Power BI** dashboard suite.
+An end-to-end statistical, visual, and machine learning evaluation of **Gaussian Copula synthetic tabular data** against **4,424 real higher-education student records** ([UCI Dataset #697](https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success)) across three analytical cohorts: **Real** (`4,424`), **Synthetic** (`4,424`), and **Combined** (`8,848`), paired with a synchronized 4-page **Power BI** chuzz dashboard suite.
 
 ---
 
